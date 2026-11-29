@@ -3,7 +3,7 @@
 
 // Función principal del programa.
 int main() {
-    std::cout << "Hello, World!" << std::endl;
+    std::cout << "Hello, Word!" << std::endl;
     // Devolver 0 indica que el programa terminó correctamente.
     return 0;
 }
