@@ -9,3 +9,6 @@ Para configurar el compilador, compilar y ejecutar el programa:
 - cmake -S . -B build -G Ninja
 - cmake --build build
 - .\build\hello.exe
+
+Ejecutar test:
+- ctest --test-dir build --output-on-failure
