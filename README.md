@@ -1,5 +1,7 @@
 Este repositorio contiene un programa de hello world.
-El propósito es aprender sobe el manejo de git, github y del ecosistema del desarrollo software profesional
+El propósito es aprender sobre el manejo de git, github y del ecosistema del desarrollo software profesional
+
+## Compilar
 
 Requisitos: Compilador C++17, CMake 3.20 o superior
 
